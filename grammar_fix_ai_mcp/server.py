@@ -3,7 +3,7 @@
 Grammar correction, spelling fixes, and writing improvement. — MEOK AI Labs."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, re
 from datetime import datetime, timezone
