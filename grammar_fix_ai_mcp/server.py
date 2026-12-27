@@ -110,7 +110,7 @@ _METER_URL = "https://proofof.ai/verify"
 
 
 @mcp.tool()
-def fix_grammar(text: str, dialect: str = "en-US", api_key: str = "") -> str:
+def fix_grammar(text: str, dialect: str = "en-US", api_key: str = "") -> dict:
     """Check and fix grammar errors including homophones, punctuation, capitalization, and common mistakes.
 
     Behavior:
@@ -186,7 +186,7 @@ def fix_grammar(text: str, dialect: str = "en-US", api_key: str = "") -> str:
 
 
 @mcp.tool()
-def check_spelling(text: str, api_key: str = "") -> str:
+def check_spelling(text: str, api_key: str = "") -> dict:
     """Check spelling against a comprehensive dictionary of common misspellings with suggestions.
 
     Behavior:
@@ -257,7 +257,7 @@ def check_spelling(text: str, api_key: str = "") -> str:
 
 
 @mcp.tool()
-def improve_readability(text: str, target_level: str = "general", api_key: str = "") -> str:
+def improve_readability(text: str, target_level: str = "general", api_key: str = "") -> dict:
     """Analyze and suggest improvements for readability using Flesch-Kincaid and other metrics.
 
     Behavior:
@@ -379,7 +379,7 @@ def _count_syllables(word: str) -> int:
 
 
 @mcp.tool()
-def analyze_tone(text: str, api_key: str = "") -> str:
+def analyze_tone(text: str, api_key: str = "") -> dict:
     """Analyze writing tone and style: formal/informal, positive/negative, assertive/tentative.
 
     Behavior:
